@@ -1,4 +1,23 @@
-# vinext-starter
+# Pill Buddies Website
+
+The official marketing website for Pill Buddies, built with Next.js, Vinext,
+and Cloudflare Workers.
+
+## Cloudflare deployment
+
+Connect this repository to a Cloudflare Worker with these build settings:
+
+- Production branch: `main`
+- Root directory: `/`
+- Build command: `npm run build`
+- Deploy command: `npm run deploy`
+- Node.js version: `22.13.0` or newer
+
+The Worker entry point, static assets, compatibility settings, and required
+bindings are defined in `wrangler.jsonc`. After the first successful deploy,
+attach the domain under **Settings > Domains & Routes > Add > Custom Domain**.
+
+## Project foundation
 
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
