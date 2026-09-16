@@ -11,6 +11,7 @@ Connect this repository to a Cloudflare Worker with these build settings:
 - Root directory: `/`
 - Build command: `npm run build`
 - Deploy command: `npm run deploy`
+- Version command: `npm run upload-version`
 - Node.js version: `22.13.0` or newer
 
 The Worker entry point, static assets, compatibility settings, and required
