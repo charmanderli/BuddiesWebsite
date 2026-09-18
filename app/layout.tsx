@@ -6,8 +6,8 @@ const nunito = Nunito({ variable: "--font-body", subsets: ["latin"] });
 const quicksand = Quicksand({ variable: "--font-display", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Pill Buddies — A kinder way to remember your medication",
-  description: "Warm, encouraging medication reminders that celebrate you when you remember.",
+  title: "Buddies: meds & health routine tracker — Kinder care, every day",
+  description: "Warm medication reminders and joyful health routines that celebrate every time you show up for yourself.",
   other: { "codex-preview": "development" },
   icons: { icon: "/pill-buddies-icon.svg", shortcut: "/pill-buddies-icon.svg" },
 };

@@ -1,6 +1,6 @@
-# Pill Buddies Website
+# Buddies: meds & health routine tracker Website
 
-The official marketing website for Pill Buddies, built with Next.js, Vinext,
+The official marketing website for Buddies: meds & health routine tracker, built with Next.js, Vinext,
 and Cloudflare Workers.
 
 ## Cloudflare deployment
