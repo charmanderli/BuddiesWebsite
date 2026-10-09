@@ -23,7 +23,7 @@ function PolicyText({ text }: { text: string }) {
 export default function Privacy() {
   return <InfoPage current="privacy" eyebrow="YOUR ROUTINE. YOUR INFORMATION." title="Privacy policy" intro={policy.intro}>
     <div className="policy-dates"><span>Effective September 29, 2026</span><span>Last updated October 9, 2026</span></div>
-    <p className="policy-provider">Buddies: Meds &amp; Health Routine Tracker is provided by Soft Signals Lab Inc., based in British Columbia, Canada.</p>
+    <p className="policy-provider">Buddies: Health Routine Tracker is provided by Soft Signals Lab Inc., based in British Columbia, Canada.</p>
     <div className="policy-layout">
       <nav className="policy-contents" aria-label="Privacy policy sections"><h2>On this page</h2><ol>{policy.sections.map(s => <li key={s.id}><a href={`#${s.id}`}>{s.title.replace(/^\d+\. /, "")}</a></li>)}</ol></nav>
       <article className="policy-body" aria-label="Privacy policy">{policy.sections.map(s => <section id={s.id} key={s.id}><h2>{s.title}</h2>{s.blocks.map((b, i) => b.kind === "list" ? <ul key={i}>{b.items?.map(item => <li key={item}><PolicyText text={item} /></li>)}</ul> : <p key={i}><PolicyText text={b.text ?? ""} /></p>)}</section>)}</article>
