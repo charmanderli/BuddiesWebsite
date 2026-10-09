@@ -1,5 +1,5 @@
 {
-  "intro": "Buddies helps you organize medication reminders and dose history. This Privacy Policy explains how information is handled when you use the app or contact us.",
+  "intro": "Buddies helps you organize routine reminders and dose history. This Privacy Policy explains how information is handled when you use the app or contact us.",
   "sections": [
     {
       "title": "1. Information you enter into Buddies",
@@ -12,7 +12,7 @@
         {
           "kind": "list",
           "items": [
-            "Medication names, doses, schedules, and reminder preferences.",
+            "Routine names, doses, schedules, and reminder preferences.",
             "Dose history (when you log a dose).",
             "Profile details and app preferences.",
             "Buddy selections, streaks, and progress information."
@@ -20,7 +20,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Medication information may reveal sensitive details about your health. You choose what to enter, and you do not need to include information beyond what you want to track."
+          "text": "Routine information may reveal sensitive details about your health. You choose what to enter, and you do not need to include information beyond what you want to track."
         }
       ]
     },
@@ -30,7 +30,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "Your Buddies information is stored locally on your device. We do not receive or store your medication records or dose history on company servers."
+          "text": "Your Buddies information is stored locally on your device. We do not receive or store your routine records or dose history on company servers."
         },
         {
           "kind": "paragraph",
@@ -52,7 +52,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "We use this information to respond, investigate problems, and manage your request. Please avoid sending medication details or other sensitive information unless necessary. You may redact screenshots before sending them."
+          "text": "We use this information to respond, investigate problems, and manage your request. Please avoid sending routine details or other sensitive information unless necessary. You may redact screenshots before sending them."
         }
       ]
     },
@@ -81,7 +81,7 @@
         {
           "kind": "list",
           "items": [
-            "Display and organize your medications and schedules.",
+            "Display and organize your routines and schedules.",
             "Schedule reminders you request.",
             "Record dose history and show progress.",
             "Provide Buddy interactions, streaks, and celebrations.",
@@ -94,7 +94,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "We do not sell your personal information or use medication records for targeted advertising."
+          "text": "We do not sell your personal information or use routine records for targeted advertising."
         }
       ]
     },
@@ -108,7 +108,7 @@
         },
         {
           "kind": "paragraph",
-          "text": "Depending on your notification settings, reminder content—including medication names—may appear on your lock screen or connected devices. You can control notification previews through your device settings."
+          "text": "Depending on your notification settings, reminder content—including routine names—may appear on your lock screen or connected devices. You can control notification previews through your device settings."
         }
       ]
     },
@@ -118,7 +118,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "text": "We do not share your locally stored medication records with advertisers, employers, insurers, or healthcare providers."
+          "text": "We do not share your locally stored routine records with advertisers, employers, insurers, or healthcare providers."
         },
         {
           "kind": "paragraph",
@@ -167,8 +167,50 @@
       ]
     },
     {
-      "title": "10. Policy changes",
+      "title": "10. Your privacy choices and rights",
       "id": "section-10",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "You can choose what information to enter, edit or delete your records using available app controls, and manage app permissions through your device settings."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Depending on applicable law, you may also request access to or correction of personal information we hold, ask about its use or disclosure, withdraw consent where applicable, or raise a privacy complaint."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Contact us using the details below. We may need to verify your identity before responding. Because your records are stored locally, we cannot retrieve them for you."
+        }
+      ]
+    },
+    {
+      "title": "11. Processing outside Canada",
+      "id": "section-11",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Service providers used for support or app distribution may process information outside Canada. Information processed in another country may be subject to that country's laws and lawful access requirements."
+        }
+      ]
+    },
+    {
+      "title": "12. Eligibility and children's privacy",
+      "id": "section-12",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Buddies is intended for people who meet the minimum age requirements applicable in their jurisdiction to independently consent to use of the Service and processing of their personal information. We do not knowingly collect personal information from children below that age through our support services."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If you believe a child has provided personal information to us, please contact us so we can review and address the situation."
+        }
+      ]
+    },
+    {
+      "title": "13. Policy changes",
+      "id": "section-13",
       "blocks": [
         {
           "kind": "paragraph",
@@ -177,8 +219,8 @@
       ]
     },
     {
-      "title": "11. Contact us",
-      "id": "section-11",
+      "title": "14. Contact us",
+      "id": "section-14",
       "blocks": [
         {
           "kind": "paragraph",
@@ -187,6 +229,10 @@
         {
           "kind": "paragraph",
           "text": "**Privacy Officer**\n**Soft Signals Lab Inc.**\nBritish Columbia, Canada\n**Email:** support@mybuddiesapp.com\n**Website:** mybuddiesapp.com"
+        },
+        {
+          "kind": "paragraph",
+          "text": "If your concern remains unresolved, you may contact the applicable privacy regulator, including the Office of the Information and Privacy Commissioner for British Columbia at **https://www.oipc.bc.ca/**."
         }
       ]
     }

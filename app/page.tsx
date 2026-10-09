@@ -1,5 +1,5 @@
 const AppStoreButton = ({ compact = false }: { compact?: boolean }) => (
-  <a className={`store-button ${compact ? "store-button--compact" : ""}`} href="#download" aria-label="Buddies: meds & health routine tracker is coming soon to the App Store">
+  <a className={`store-button ${compact ? "store-button--compact" : ""}`} href="#download" aria-label="Buddies: health routine tracker is coming soon to the App Store">
     <span className="store-icon" aria-hidden="true">●</span>
     <span><small>Coming soon on the</small><strong>App Store</strong></span>
   </a>
@@ -48,7 +48,7 @@ const feedBuddies: Array<{ name: string; dose: string; kind: BuddyKind; tone: st
 ];
 
 const FeedPhone = () => (
-  <div className="feed-phone" aria-label="Buddies: meds & health routine tracker Feed page preview">
+  <div className="feed-phone" aria-label="Buddies: health routine tracker Feed page preview">
     <div className="feed-phone-speaker" />
     <div className="feed-screen">
       <div className="feed-status"><span>9:41</span><span>● ● ▰</span></div>
@@ -72,20 +72,20 @@ export default function Home() {
   return (
     <main>
       <nav className="nav wrap" aria-label="Primary navigation">
-        <a className="brand" href="#top" aria-label="Buddies: meds & health routine tracker home"><img src="/pill-buddies-icon.svg" alt="" /><span className="brand-lockup"><strong>Buddies</strong><small>meds &amp; health routine tracker</small></span></a>
+        <a className="brand" href="#top" aria-label="Buddies: health routine tracker home"><img src="/pill-buddies-icon.svg" alt="" /><span className="brand-lockup"><strong>Buddies</strong><small>health routine tracker</small></span></a>
         <div className="nav-links"><a href="#how-it-works">How it works</a><a href="#our-story">Our story</a><AppStoreButton compact /></div>
       </nav>
 
       <section className="hero wrap" id="top">
         <div className="hero-copy">
-          <p className="eyebrow"><span>♥</span> Meds and healthy routines, made kinder</p>
+          <p className="eyebrow"><span>♥</span> Everyday routines, made kinder</p>
           <h1>Care for your health.<br /><em>Grow with a buddy.</em></h1>
-          <p className="hero-lede">Buddies: meds &amp; health routine tracker turns medications and everyday health habits into small acts of care—without the guilt when life gets messy.</p>
+          <p className="hero-lede">Buddies: health routine tracker turns everyday routines into small acts of care—without the guilt when life gets messy.</p>
           <div className="hero-actions"><AppStoreButton /><a className="text-link" href="#how-it-works">See how it works <span>↓</span></a></div>
-          <p className="platform-note">For medications, supplements, movement, mindfulness, reading, and more.</p>
+          <p className="platform-note">For daily routines, movement, mindfulness, reading, and more.</p>
         </div>
 
-        <div className="hero-visual" aria-label="Buddies: meds & health routine tracker app preview">
+        <div className="hero-visual" aria-label="Buddies: health routine tracker app preview">
           <span className="spark spark--one">✦</span><span className="spark spark--two">♥</span><span className="spark spark--three">✦</span>
           <div className="phone"><div className="phone-speaker" /><div className="phone-screen">
             <div className="phone-status"><span>9:41</span><span>● ● ▰</span></div>
@@ -105,7 +105,7 @@ export default function Home() {
       <section className="how wrap" id="how-it-works">
         <div className="section-heading"><p className="eyebrow">HOW IT WORKS</p><h2>A little encouragement goes a long way.</h2><p>Build a routine that feels friendly, forgiving, and genuinely yours.</p></div>
         <div className="feature-grid">
-          <article className="feature-card feature-card--blue"><span className="step">01</span><span className="feature-icon">◷</span><h3>Choose what you care for</h3><p>Add a medication, supplement, or health routine and make it fit your real life.</p></article>
+          <article className="feature-card feature-card--blue"><span className="step">01</span><span className="feature-icon">◷</span><h3>Choose what you care for</h3><p>Add a daily routine and make it fit your real life.</p></article>
           <article className="feature-card feature-card--lavender"><span className="step">02</span><span className="feature-icon">♥</span><h3>Care for your little buddy</h3><p>Give each routine a buddy. Check in and watch them perk up right alongside you.</p></article>
           <article className="feature-card feature-card--peach"><span className="step">03</span><span className="feature-icon">✦</span><h3>Celebrate the win</h3><p>Notice your progress, build gentle streaks, and feel proud of the care you gave yourself.</p></article>
         </div>
@@ -120,14 +120,14 @@ export default function Home() {
 
       <section className="story" id="our-story"><div className="story-inner wrap">
         <div className="story-art"><div className="big-buddy"><Buddy kind="mint" size={250} /></div><span className="story-pill story-pill--one" /><span className="story-pill story-pill--two" /><span className="story-star">✦</span></div>
-        <div className="story-copy"><p className="eyebrow">WHY I BUILT BUDDIES</p><h2>I needed a kinder way to care for myself, too.</h2><p>I take everyday medications and supplements—like allergy pills, Diane, and vitamins—and I try to make time for movement, mindfulness, and reading. My mom takes daily medication to manage her blood pressure, and a close friend relies on daily medication for a hormone-related condition.</p><p>We all know what it’s like to forget or fall out of rhythm.</p><p>Feeling guilty afterward never really helped any of us. I wanted something that wouldn’t judge me on a messy day, but would notice and celebrate every time I showed up for myself—creating a positive cycle that makes healthy habits easier to build.</p><p>So I built Buddies: meds &amp; health routine tracker for myself and for everyone like me. Take care of your little buddies, and they’ll help you take care of yourself.</p><p className="signature">— Shufei, creator of Buddies <span>♥</span></p></div>
+        <div className="story-copy"><p className="eyebrow">WHY I BUILT BUDDIES</p><h2>I needed a kinder way to care for myself, too.</h2><p>My everyday routines include taking allergy pills, Diane, and vitamins, as well as making time for movement, mindfulness, and reading. My mom has a daily routine for managing her blood pressure, and a close friend has one for a hormone-related condition.</p><p>We all know what it’s like to forget or fall out of rhythm.</p><p>Feeling guilty afterward never really helped any of us. I wanted something that wouldn’t judge me on a messy day, but would notice and celebrate every time I showed up for myself—creating a positive cycle that makes healthy habits easier to build.</p><p>So I built Buddies: health routine tracker for myself and for everyone like me. Take care of your little buddies, and they’ll help you take care of yourself.</p><p className="signature">— Shufei, creator of Buddies <span>♥</span></p></div>
       </div></section>
 
-      <section className="trust wrap"><div><span>♡</span><h3>Your routine, your data.</h3><p>Your health information deserves care. Buddies is designed with privacy in mind and never sells your personal data.</p></div><div><span>☼</span><h3>Progress, not perfection.</h3><p>Missed a dose or a routine? You’re human. Start again without losing the joy of everything you’ve already accomplished.</p></div><div><span>✦</span><h3>Customizable and fun to explore.</h3><p>Pick your buddies, accessories, and reminder style. Track medications, running, meditation, reading, and more. Whatever you’re caring for, there’s a buddy for you.</p></div></section>
+      <section className="trust wrap"><div><span>♡</span><h3>Your routine, your data.</h3><p>Your health information deserves care. Buddies is designed with privacy in mind and never sells your personal data.</p></div><div><span>☼</span><h3>Progress, not perfection.</h3><p>Missed a dose or a routine? You’re human. Start again without losing the joy of everything you’ve already accomplished.</p></div><div><span>✦</span><h3>Customizable and fun to explore.</h3><p>Pick your buddies, accessories, and reminder style. Track your daily routines, from running and meditation to reading and more. Whatever you’re caring for, there’s a buddy for you.</p></div></section>
 
-      <section className="download" id="download"><div className="download-inner wrap"><img src="/pill-buddies-icon.svg" alt="Buddies: meds & health routine tracker app icon" /><p className="eyebrow">COMING SOON</p><h2>Meet the buddy who helps you care for yourself.</h2><p>Kinder medication reminders and joyful health routines are on their way to your pocket.</p><AppStoreButton /><small>iPhone first · Android to follow</small></div></section>
+      <section className="download" id="download"><div className="download-inner wrap"><img src="/pill-buddies-icon.svg" alt="Buddies: health routine tracker app icon" /><p className="eyebrow">COMING SOON</p><h2>Meet the buddy who helps you care for yourself.</h2><p>Kinder reminders and joyful health routines are on their way to your pocket.</p><AppStoreButton /><small>iPhone first · Android to follow</small></div></section>
 
-      <footer className="footer wrap"><a className="brand" href="#top"><img src="/pill-buddies-icon.svg" alt="" /><span className="brand-lockup"><strong>Buddies</strong><small>meds &amp; health routine tracker</small></span></a><p>by Soft Signals Lab Inc.<br /><span>Made with care in Vancouver ♥</span></p><div><a href="/privacy">Privacy</a><a href="/support">Support</a><a href="#download">App updates</a></div></footer>
+      <footer className="footer wrap"><a className="brand" href="#top"><img src="/pill-buddies-icon.svg" alt="" /><span className="brand-lockup"><strong>Buddies</strong><small>health routine tracker</small></span></a><p>by Soft Signals Lab Inc.<br /><span>Made with care in Vancouver ♥</span></p><div><a href="/privacy">Privacy</a><a href="/support">Support</a><a href="#download">App updates</a></div></footer>
     </main>
   );
 }
