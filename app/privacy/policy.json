@@ -167,50 +167,8 @@
       ]
     },
     {
-      "title": "10. Your privacy choices and rights",
+      "title": "10. Policy changes",
       "id": "section-10",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "You can choose what information to enter, edit or delete your records using available app controls, and manage app permissions through your device settings."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Depending on applicable law, you may also request access to or correction of personal information we hold, ask about its use or disclosure, withdraw consent where applicable, or raise a privacy complaint."
-        },
-        {
-          "kind": "paragraph",
-          "text": "Contact us using the details below. We may need to verify your identity before responding. Because your records are stored locally, we cannot retrieve them for you."
-        }
-      ]
-    },
-    {
-      "title": "11. Processing outside Canada",
-      "id": "section-11",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Service providers used for support or app distribution may process information outside Canada. Information processed in another country may be subject to that country's laws and lawful access requirements."
-        }
-      ]
-    },
-    {
-      "title": "12. Eligibility and children's privacy",
-      "id": "section-12",
-      "blocks": [
-        {
-          "kind": "paragraph",
-          "text": "Buddies is intended for people who meet the minimum age requirements applicable in their jurisdiction to independently consent to use of the Service and processing of their personal information. We do not knowingly collect personal information from children below that age through our support services."
-        },
-        {
-          "kind": "paragraph",
-          "text": "If you believe a child has provided personal information to us, please contact us so we can review and address the situation."
-        }
-      ]
-    },
-    {
-      "title": "13. Policy changes",
-      "id": "section-13",
       "blocks": [
         {
           "kind": "paragraph",
@@ -219,8 +177,8 @@
       ]
     },
     {
-      "title": "14. Contact us",
-      "id": "section-14",
+      "title": "11. Contact us",
+      "id": "section-11",
       "blocks": [
         {
           "kind": "paragraph",
@@ -229,10 +187,6 @@
         {
           "kind": "paragraph",
           "text": "**Privacy Officer**\n**Soft Signals Lab Inc.**\nBritish Columbia, Canada\n**Email:** support@mybuddiesapp.com\n**Website:** mybuddiesapp.com"
-        },
-        {
-          "kind": "paragraph",
-          "text": "If your concern remains unresolved, you may contact the applicable privacy regulator, including the Office of the Information and Privacy Commissioner for British Columbia at **https://www.oipc.bc.ca/**."
         }
       ]
     }
