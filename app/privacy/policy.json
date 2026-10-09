@@ -1,0 +1,194 @@
+{
+  "intro": "Buddies helps you organize medication reminders and dose history. This Privacy Policy explains how information is handled when you use the app or contact us.",
+  "sections": [
+    {
+      "title": "1. Information you enter into Buddies",
+      "id": "section-1",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Depending on how you use the app, you may enter:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Medication names, doses, schedules, and reminder preferences.",
+            "Dose history (when you log a dose).",
+            "Profile details and app preferences.",
+            "Buddy selections, streaks, and progress information."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "Medication information may reveal sensitive details about your health. You choose what to enter, and you do not need to include information beyond what you want to track."
+        }
+      ]
+    },
+    {
+      "title": "2. Local storage",
+      "id": "section-2",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Your Buddies information is stored locally on your device. We do not receive or store your medication records or dose history on company servers."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Buddies does not offer accounts or cloud sync."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Your device's operating system may include app data in device backups, depending on your settings. These backups are managed by your device or backup provider, such as Apple or Google, under its own terms and privacy policy."
+        }
+      ]
+    },
+    {
+      "title": "3. Information we receive when you contact us",
+      "id": "section-3",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "If you contact us for support, feedback, or a privacy request, we receive the information you provide. This may include your email address, name, message, and any screenshots or attachments."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We use this information to respond, investigate problems, and manage your request. Please avoid sending medication details or other sensitive information unless necessary. You may redact screenshots before sending them."
+        }
+      ]
+    },
+    {
+      "title": "4. Technical information",
+      "id": "section-4",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Apple or Google may provide us with app-store reports, such as download statistics and crash or performance information, depending on their services and your settings. They also handle information associated with downloading the app."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Buddies does not include third-party analytics, advertising, or crash-reporting tools."
+        }
+      ]
+    },
+    {
+      "title": "5. How information is used",
+      "id": "section-5",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Buddies uses information on your device to:"
+        },
+        {
+          "kind": "list",
+          "items": [
+            "Display and organize your medications and schedules.",
+            "Schedule reminders you request.",
+            "Record dose history and show progress.",
+            "Provide Buddy interactions, streaks, and celebrations.",
+            "Remember your preferences."
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": "We use information received through support channels to answer questions, address issues, and handle privacy requests."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We do not sell your personal information or use medication records for targeted advertising."
+        }
+      ]
+    },
+    {
+      "title": "6. Notifications and permissions",
+      "id": "section-6",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Buddies requests notification permission to deliver reminders. You can change or disable this permission in your device settings. Notifications are the only device permission Buddies requests."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Depending on your notification settings, reminder content—including medication names—may appear on your lock screen or connected devices. You can control notification previews through your device settings."
+        }
+      ]
+    },
+    {
+      "title": "7. Sharing information",
+      "id": "section-7",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "We do not share your locally stored medication records with advertisers, employers, insurers, or healthcare providers."
+        },
+        {
+          "kind": "paragraph",
+          "text": "Information you send us may be processed by service providers that help us operate support services, such as our email provider. We limit this processing to the purposes described in this policy."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We may disclose information we hold when required by applicable law or a valid legal process."
+        },
+        {
+          "kind": "paragraph",
+          "text": "If you choose to share a screenshot or other app content outside Buddies, the recipient or service may retain and use it under its own practices."
+        }
+      ]
+    },
+    {
+      "title": "8. Retention and deletion",
+      "id": "section-8",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "Locally stored information remains on your device until you delete it or remove the app's data. Uninstalling the app generally removes its local data, but copies may remain in device backups. Backup deletion and restoration depend on your device and provider settings."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We retain support correspondence only as long as reasonably needed to resolve your request, maintain necessary records, or meet legal obligations. You can contact us to request deletion of information we hold, subject to applicable exceptions."
+        },
+        {
+          "kind": "paragraph",
+          "text": "We cannot remotely access or delete information stored only on your device."
+        }
+      ]
+    },
+    {
+      "title": "9. Security",
+      "id": "section-9",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "We use reasonable safeguards appropriate to the personal information we handle. No device, storage system, or method of transmission can be guaranteed completely secure."
+        },
+        {
+          "kind": "paragraph",
+          "text": "You can help protect your information by keeping your device updated, using a device passcode, and reviewing your backup and notification settings."
+        }
+      ]
+    },
+    {
+      "title": "10. Policy changes",
+      "id": "section-10",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "We may update this policy as our practices or legal requirements change. We will update the date above and provide notice of material changes through an appropriate channel. Where new consent is required, we will request it."
+        }
+      ]
+    },
+    {
+      "title": "11. Contact us",
+      "id": "section-11",
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": "For privacy questions, requests, or complaints, contact:"
+        },
+        {
+          "kind": "paragraph",
+          "text": "**Privacy Officer**\n**Soft Signals Lab Inc.**\nBritish Columbia, Canada\n**Email:** support@mybuddiesapp.com\n**Website:** mybuddiesapp.com"
+        }
+      ]
+    }
+  ]
+}

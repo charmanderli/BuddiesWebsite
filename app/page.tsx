@@ -127,7 +127,7 @@ export default function Home() {
 
       <section className="download" id="download"><div className="download-inner wrap"><img src="/pill-buddies-icon.svg" alt="Buddies: meds & health routine tracker app icon" /><p className="eyebrow">COMING SOON</p><h2>Meet the buddy who helps you care for yourself.</h2><p>Kinder medication reminders and joyful health routines are on their way to your pocket.</p><AppStoreButton /><small>iPhone first · Android to follow</small></div></section>
 
-      <footer className="footer wrap"><a className="brand" href="#top"><img src="/pill-buddies-icon.svg" alt="" /><span className="brand-lockup"><strong>Buddies</strong><small>meds &amp; health routine tracker</small></span></a><p>by Soft Signals Lab Inc.<br /><span>Made with care in Vancouver ♥</span></p><div><span>Privacy</span><span>Terms</span><a href="#download">App updates</a></div></footer>
+      <footer className="footer wrap"><a className="brand" href="#top"><img src="/pill-buddies-icon.svg" alt="" /><span className="brand-lockup"><strong>Buddies</strong><small>meds &amp; health routine tracker</small></span></a><p>by Soft Signals Lab Inc.<br /><span>Made with care in Vancouver ♥</span></p><div><a href="/privacy">Privacy</a><a href="/support">Support</a><a href="#download">App updates</a></div></footer>
     </main>
   );
 }
