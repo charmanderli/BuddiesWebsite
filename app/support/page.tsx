@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 const questions = [
-  { title: "How do I get started?", answer: "Add a daily routine, choose a buddy, and set your reminder times. When you take a dose or complete a routine, log it on Today. History lets you look back at your recorded activity." },
+  { title: "How do I get started?", answer: "Add a daily routine, choose a buddy, and set your reminder times. When you take a dose or complete a routine, log it on Today. Calendar lets you look back at your recorded activity and peek at upcoming check-ins." },
   { title: "Why didn’t I receive a reminder?", answer: "Check that reminders are enabled in Buddies and that notifications are allowed for Buddies in your iPhone settings. Review your Focus and notification-delivery settings, then open Buddies again. Device settings and iOS can delay or suppress notifications; keep a separate reminder for medically important or time-sensitive doses." },
   { title: "What does ‘Not logged’ mean?", answer: "It means Buddies has no recorded check-in for that dose or routine. It does not mean you definitely missed it. Buddies records what you log; it cannot verify whether you completed a routine." },
   { title: "Do I need an account? Is my data synced?", answer: "No account is needed. Your routines and history are stored on your device, with no Buddies cloud sync. Device backups may include app data, depending on your settings. We cannot retrieve your locally stored records for you." },

@@ -63,7 +63,7 @@ const FeedPhone = () => (
         </div>)}
       </div>
       <p className="feed-encouragement">Every check-in is a little act of care 💙</p>
-      <div className="feed-tabs"><span className="active">☀<small>Today</small></span><span>▦<small>History</small></span><span>◒<small>Routines</small></span><span>♡<small>Me</small></span></div>
+      <div className="feed-tabs"><span className="active">☀<small>Today</small></span><span>▦<small>Calendar</small></span><span>◒<small>Routines</small></span><span>♡<small>Me</small></span></div>
     </div>
   </div>
 );
